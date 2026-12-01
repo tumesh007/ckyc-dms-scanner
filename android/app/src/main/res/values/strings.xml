@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CKYC &amp; DMS Scanner</string>
+    <string name="title_activity_main">CKYC &amp; DMS Scanner</string>
+    <string name="package_name">com.local.ckycdms</string>
+    <string name="custom_url_scheme">com.local.ckycdms</string>
+</resources>

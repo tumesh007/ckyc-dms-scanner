@@ -1,0 +1,8 @@
+{
+  "appId": "com.local.ckycdms",
+  "appName": "CKYC & DMS Scanner",
+  "webDir": "dist",
+  "android": {
+    "allowMixedContent": false
+  }
+}
